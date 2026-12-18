@@ -3,3 +3,7 @@ timestamp_utc,url,status,status_code,response_ms
 2026-12-18 15:09:51,https://www.python.org,UP,200,17
 2026-12-18 15:09:51,https://aws.amazon.com,UP,200,111
 2026-12-18 15:09:51,https://example.com,UP,200,25
+2026-12-18 20:22:19,https://github.com,UP,200,28
+2026-12-18 20:22:19,https://www.python.org,UP,200,89
+2026-12-18 20:22:19,https://aws.amazon.com,UP,200,145
+2026-12-18 20:22:19,https://example.com,UP,200,27
