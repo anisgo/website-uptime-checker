@@ -1,0 +1,5 @@
+# One URL per line. Lines starting with # are ignored.
+https://github.com
+https://www.python.org
+https://aws.amazon.com
+https://example.com
